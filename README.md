@@ -20,8 +20,8 @@
 |---------|---------|-------------|
 | [DesapegaUai](https://github.com/DesapegaUai/DesapegaUai) · [site](https://desapegauai.com.br) | Marketplace de compra e venda de usados de Viçosa e região. Fui Product Owner e autora da maior parte do código | Node.js, Express, MySQL, React, Socket.IO, Playwright |
 | [MedConnect](https://github.com/devrhayaneads-maker/MedConnect) · [abrir](https://devrhayaneads-maker.github.io/MedConnect/) | App de agendamento de consultas com chat em tempo real | Flutter, Dart, Firebase |
-| [NOVABANK](https://github.com/devrhayaneads-maker/sistema-bancario-etapa1) | Sistema bancário no terminal: contas, transferências, extrato e dados salvos em arquivo | C++ |
-| [Site pessoal](https://github.com/devrhayaneads-maker/sistema) | Site em português e inglês com login e painel administrativo | PHP, CodeIgniter 4, MySQL |
+| [NOVABANK](https://github.com/devrhayaneads-maker/novabank) | Sistema bancário no terminal: contas, transferências, extrato e dados salvos em arquivo | C++ |
+| [Site pessoal](https://github.com/devrhayaneads-maker/site-pessoal-codeigniter) | Site em português e inglês com login e painel administrativo | PHP, CodeIgniter 4, MySQL |
 | [Citrax Energy](https://github.com/devrhayaneads-maker/citrax-energy) · [abrir](https://devrhayaneads-maker.github.io/citrax-energy/) | Landing page de uma marca fictícia de energético | HTML, CSS, JavaScript |
 
 ### 🤖 Linguagens e Tecnologias
