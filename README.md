@@ -14,7 +14,9 @@
 
 ---
 
-### 🚀 Projetos em destaque
+### 🎓 Projetos da faculdade
+
+Feitos no curso de Análise e Desenvolvimento de Sistemas da UNIVIÇOSA.
 
 | Projeto | O que é | Tecnologias |
 |---------|---------|-------------|
